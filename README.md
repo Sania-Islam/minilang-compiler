@@ -80,5 +80,5 @@ tests/        valid and invalid MiniLang programs
 | Member | Work |
 |---|---|
 | Partner A | lexer, parser, AST |
-| Partner B | semantic analysis, optimization |
-| Partner C | code generation, CLI, web interface, tests |
+| Partner B | semantic analysis, optimization, web interface |
+| Partner C | code generation, CLI, tests |
