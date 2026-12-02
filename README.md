@@ -54,6 +54,15 @@ py app.py
 ```
 Open http://127.0.0.1:5000
 
+Online (Streamlit Community Cloud, free, deploys from GitHub):
+
+```
+py -m streamlit run streamlit_app.py       test it on your computer first
+```
+Then go to https://share.streamlit.io, sign in with GitHub, press "Create app",
+choose this repository, branch `main` and the main file `streamlit_app.py`.
+The online version only compiles to C code; it does not run programs on the server.
+
 Tests:
 
 ```
@@ -71,7 +80,7 @@ py run_tests.py
 
 ```
 lexer.py  parser.py  ast_nodes.py  semantic.py  optimizer.py  codegen_c.py
-compiler.py   main.py   app.py   run_tests.py
+compiler.py   main.py   app.py (Flask)   streamlit_app.py (online)   run_tests.py
 tests/        valid and invalid MiniLang programs
 ```
 
